@@ -1,0 +1,6 @@
+{
+  "name": "Spinassi Chocolate — Confirmação de Presença",
+  "description": "Confirme sua presença na Confraternização dos Guias da Spinassi Chocolate, receba confirmação por e-mail/WhatsApp e garanta seu QR Code de acesso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
